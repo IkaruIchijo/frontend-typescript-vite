@@ -1,0 +1,46 @@
+<body>
+<main class="container">
+  <header class="page-header">
+    <h1>SmartTask</h1>
+    <p>Gestor de tareas con TypeScript</p>
+  </header>
+
+  <section class="task-form-section">
+    <h2>Nueva tarea</h2>
+
+    <form id="task-form">
+      <div>
+        <label for="task-title">Titulo</label>
+        <input
+          type="text"
+          id="task-title"
+          placeholder="Ej: Estudiar TypeScript"
+        />
+      </div>
+
+      <div>
+        <label for="task-priority">Prioridad</label>
+        <select id="task-priority">
+          <option value="LOW">Baja</option>
+          <option value="MEDIUM" selected>Media</option>
+          <option value="HIGH">Alta</option>
+        </select>
+      </div>
+
+      <button type="submit">Agregar tarea</button>
+
+      <p id="form-message"></p>
+    </form>
+  </section>
+
+  <section>
+    <h2>Mis tareas</h2>
+
+    <div id="task-list">
+      <!-- Las tareas se cargarán aquí desde TypeScript -->
+    </div>
+  </section>
+</main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
